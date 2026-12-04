@@ -1,0 +1,10 @@
+<section>
+  <h1><%= profile.displayName || profile.username %></h1>
+  <p><%= profile.bio || '' %></p>
+</section>
+<section>
+  <h2>Articles</h2>
+  <% articles.forEach(function (article) { %>
+    <h3><a href="/articles/<%= article.slug %>"><%= article.title %></a></h3>
+  <% }) %>
+</section>

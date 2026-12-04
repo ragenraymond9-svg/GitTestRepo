@@ -1,0 +1,21 @@
+<section>
+  <h1>Latest Articles</h1>
+  <% if (articles.length === 0) { %>
+    <p>No articles yet.</p>
+  <% } %>
+  <% articles.forEach(function (article) { %>
+    <article>
+      <h2><a href="/articles/<%= article.slug %>"><%= article.title %></a></h2>
+      <p><%= article.shortDescription %></p>
+    </article>
+  <% }) %>
+</section>
+<section>
+  <h1>Latest Blogs</h1>
+  <% blogs.forEach(function (blog) { %>
+    <article>
+      <h2><a href="/blogs/<%= blog.slug %>"><%= blog.title %></a></h2>
+      <p><%= blog.description %></p>
+    </article>
+  <% }) %>
+</section>
